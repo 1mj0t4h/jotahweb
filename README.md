@@ -15,7 +15,7 @@ Abre `index.html` en el navegador.
 ## Personalizar
 
 - **Foto:** por defecto usa el avatar de GitHub. Para usar otra, sube por ejemplo `avatar.jpg` al repo y cambia el `src` de la imagen en `index.html`.
-- **Enlaces:** edita la lista `<ul class="links">` en `index.html`.
+- **Enlaces:** edita las listas `<ul class="socials">` (iconos) y `<ul class="links">` (botones) en `index.html`.
 - **Colores:** variables al inicio de `style.css`.
 
 Iconos de marca: [Simple Icons](https://simpleicons.org) (CC0).

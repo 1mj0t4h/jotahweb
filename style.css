@@ -1,11 +1,8 @@
 :root {
-  --bg: #0f1115;
-  --bg-accent: #1b1f2a;
-  --card: rgba(255, 255, 255, 0.04);
-  --text: #f2f3f5;
-  --muted: #9aa0ab;
-  --button: #1f2430;
-  --button-border: rgba(255, 255, 255, 0.08);
+  --page: #a5a6ab;
+  --card: #ecedf1;
+  --button: #ffffff;
+  --text: #111111;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -15,16 +12,20 @@ body {
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 48px 16px;
+  padding: 32px 16px;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: var(--text);
-  background: radial-gradient(circle at top, var(--bg-accent), var(--bg) 70%) fixed;
+  background: var(--page);
 }
 
 .card {
   width: 100%;
-  max-width: 480px;
+  max-width: 720px;
+  min-height: calc(100vh - 64px);
+  padding: 96px 36px 64px;
   text-align: center;
+  background: var(--card);
+  border-radius: 32px;
 }
 
 .avatar {
@@ -32,51 +33,46 @@ body {
   height: 120px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  background: #fff;
 }
 
-.name { margin-top: 16px; font-size: 1.5rem; font-weight: 700; }
-.bio { margin-top: 6px; color: var(--muted); }
+.name { margin-top: 18px; font-size: 1.9rem; font-weight: 600; }
 
-.links { list-style: none; margin-top: 32px; display: grid; gap: 14px; }
+.socials {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 16px;
+}
+
+.socials a { display: block; color: var(--text); transition: transform 0.15s ease, opacity 0.15s ease; }
+.socials a:hover, .socials a:focus-visible { transform: scale(1.12); opacity: 0.75; }
+.socials svg { width: 30px; height: 30px; fill: currentColor; display: block; }
+
+.links { list-style: none; margin-top: 48px; display: grid; gap: 18px; }
 
 .link {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px 56px;
-  border-radius: 14px;
+  display: block;
+  padding: 26px 24px;
+  border-radius: 10px;
   background: var(--button);
-  border: 1px solid var(--button-border);
   color: var(--text);
   text-decoration: none;
-  font-weight: 600;
-  transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+  font-size: 1.15rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.link svg {
-  position: absolute;
-  left: 20px;
-  width: 22px;
-  height: 22px;
-  fill: currentColor;
+.link:hover, .link:focus-visible {
+  transform: scale(1.02);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
-.link:hover, .link:focus-visible { transform: translateY(-2px); outline: none; }
-
-.link--instagram:hover, .link--instagram:focus-visible {
-  background: linear-gradient(45deg, #f09433, #dc2743 50%, #bc1888);
+@media (max-width: 480px) {
+  body { padding: 0; }
+  .card { border-radius: 0; min-height: 100vh; padding: 64px 20px 48px; }
 }
-.link--x:hover, .link--x:focus-visible { background: #000; }
-.link--tiktok:hover, .link--tiktok:focus-visible { background: #010101; box-shadow: -2px 0 #25f4ee, 2px 0 #fe2c55; }
-.link--linkedin:hover, .link--linkedin:focus-visible { background: #0a66c2; }
-.link--github:hover, .link--github:focus-visible { background: #24292f; }
-
-.footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) {
-  .link { transition: none; }
-  .link:hover { transform: none; }
+  .socials a, .link { transition: none; }
 }
