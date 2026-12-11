@@ -1,12 +1,14 @@
 :root {
-  --page: #a5a6ab;
-  --card: #ecedf1;
-  --text: #111111;
-  --icon-size: clamp(30px, 9vw, 42px);
-  --icon-gap: clamp(20px, 7vw, 44px);
+  --page: #000000;
+  --card: #000000;
+  --text: #ffffff;
+  --icon-size: clamp(36px, 11vw, 56px);
+  --icon-gap: clamp(18px, 6vw, 52px);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: #000; }
 
 body {
   min-height: 100vh;
@@ -32,21 +34,21 @@ body {
   text-align: center;
   background: var(--card);
   border-radius: 32px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+  border: 1px solid #1c1c1c;
 }
 
 .avatar {
-  width: clamp(120px, 34vw, 150px);
-  height: clamp(120px, 34vw, 150px);
+  width: clamp(130px, 38vw, 170px);
+  height: clamp(130px, 38vw, 170px);
   border-radius: 50%;
   object-fit: cover;
-  background: #fff;
-  border: 4px solid #fff;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  background: #111;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.08);
 }
 
 .name {
-  margin-top: 20px;
+  margin-top: clamp(28px, 6vh, 40px);
   font-size: clamp(1.6rem, 6vw, 2rem);
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -58,7 +60,7 @@ body {
   flex-wrap: nowrap;
   justify-content: center;
   gap: var(--icon-gap);
-  margin-top: 40px;
+  margin-top: clamp(40px, 8vh, 64px);
 }
 
 .socials a {
@@ -67,13 +69,13 @@ body {
   border-radius: 8px;
   transition: transform 0.15s ease, opacity 0.15s ease;
 }
-.socials a:hover { transform: translateY(-3px) scale(1.08); opacity: 0.7; }
+.socials a:hover { transform: translateY(-3px) scale(1.08); opacity: 0.75; }
 .socials a:focus-visible { outline: 2px solid var(--text); outline-offset: 6px; }
 .socials svg { width: var(--icon-size); height: var(--icon-size); fill: currentColor; display: block; }
 
 @media (max-width: 480px) {
   body { padding: 0; }
-  .card { border-radius: 0; min-height: 100dvh; box-shadow: none; padding: 48px 16px; }
+  .card { border-radius: 0; min-height: 100dvh; box-shadow: none; border: none; padding: 48px 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
