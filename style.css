@@ -75,6 +75,9 @@ body {
 
 /* Botón de descarga de la guía */
 .pdf-btn {
+  font-family: inherit;
+  background: transparent;
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -92,6 +95,38 @@ body {
 .pdf-btn svg { width: 20px; height: 20px; }
 .pdf-btn:hover { background: var(--text); color: var(--page); transform: translateY(-2px); }
 .pdf-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+
+/* Ventana de compra */
+.buy {
+  margin: auto;
+  width: min(420px, calc(100vw - 32px));
+  padding: 40px 24px 28px;
+  border: 1px solid #2a2a2a;
+  border-radius: 24px;
+  background: #0b0b0b;
+  color: var(--text);
+  text-align: center;
+}
+.buy::backdrop { background: rgba(0, 0, 0, 0.75); }
+.buy-close {
+  position: absolute; top: 10px; right: 14px;
+  background: none; border: 0; color: #aaa; font-size: 1.8rem; cursor: pointer; line-height: 1;
+}
+.buy-close:hover { color: var(--text); }
+.buy-title { font-size: 1.35rem; margin-bottom: 10px; }
+.buy-text { color: #cfcfcf; }
+.buy-langs { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+.buy-langs button {
+  padding: 14px; border: 2px solid #444; border-radius: 14px; background: transparent;
+  color: var(--text); font: inherit; font-weight: 700; font-size: 1.05rem; cursor: pointer;
+}
+.buy-langs button:hover, .buy-langs button:focus-visible { border-color: var(--text); background: #161616; outline: none; }
+.buy-price { font-size: 2.2rem; font-weight: 800; margin: 12px 0 4px; }
+.buy-pay { margin-top: 16px; }
+.buy-pay[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
+.buy-note { margin-top: 18px; font-size: 0.85rem; color: #999; line-height: 1.45; }
+.buy-back { margin-top: 16px; background: none; border: 0; color: #aaa; font: inherit; font-size: 0.9rem; cursor: pointer; }
+.buy-back:hover { color: var(--text); }
 
 @media (max-width: 480px) {
   body { padding: 0; }

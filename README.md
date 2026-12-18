@@ -19,3 +19,7 @@ Abre `index.html` en el navegador.
 - **Colores:** variables al inicio de `style.css`.
 
 Iconos de marca: [Simple Icons](https://simpleicons.org) (CC0).
+
+## Venta de Jotahcron.pdf
+
+El botón "Quiero ver Jotahcron.pdf" abre una ventana: la persona elige idioma (English, Español, Português), ve el precio y paga en Hotmart, que le entrega el PDF. El PDF ya no está en este repo (sería descargable gratis). Para activar la venta pega los links de checkout de Hotmart en `CHECKOUT` dentro de `comprar.js`; el precio está en `PRECIO`. Mientras un link esté vacío, ese idioma muestra "Muy pronto".
