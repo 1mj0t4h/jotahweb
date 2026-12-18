@@ -1,11 +1,11 @@
 // Venta de Jotahcron.pdf: botón → elegir idioma → pagar en Hotmart → Hotmart entrega el PDF.
 // Para activar la venta pega aquí el link de checkout de Hotmart de cada idioma
 // (Hotmart → Productos → tu producto → Herramientas/Links de venta → "Checkout").
-const PRECIO = "US$ 4.49";
+const PRECIO = "US$ 3.90";
 const CHECKOUT = {
-  es: "", // ej. "https://pay.hotmart.com/XXXXXXXX"
-  en: "",
-  pt: "",
+  es: "https://pay.hotmart.com/S109042733Q",
+  en: "https://pay.hotmart.com/I109042751T",
+  pt: "https://pay.hotmart.com/W109042762K",
 };
 
 const TXT = {
