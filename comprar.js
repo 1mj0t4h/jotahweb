@@ -1,7 +1,7 @@
 // Venta de Jotahcron.pdf: botón → elegir idioma → pagar en Hotmart → Hotmart entrega el PDF.
 // Para activar la venta pega aquí el link de checkout de Hotmart de cada idioma
 // (Hotmart → Productos → tu producto → Herramientas/Links de venta → "Checkout").
-const PRECIO = "US$ 3.90";
+const PRECIO = "US$ 7.88";
 const CHECKOUT = {
   es: "https://pay.hotmart.com/S109042733Q",
   en: "https://pay.hotmart.com/I109042751T",
@@ -14,7 +14,7 @@ const TXT = {
     titulo: "Jotahcron.pdf en español",
     texto: "Para ver el PDF debes pagar",
     pagar: "Pagar y ver el PDF",
-    nota: "Pago seguro con Hotmart (tarjeta y medios de pago de tu país). Apenas pagas, Hotmart te da acceso al PDF y te lo manda a tu correo.",
+    nota: "Hotmart te muestra el precio convertido a la moneda de tu país (en Argentina, en pesos). Pago seguro con tarjeta y medios de pago locales. Apenas pagas, Hotmart te da acceso al PDF y te lo manda a tu correo.",
     pronto: "Muy pronto disponible",
     volver: "← Cambiar idioma",
     cerrar: "Cerrar",
@@ -24,7 +24,7 @@ const TXT = {
     titulo: "Jotahcron.pdf in English",
     texto: "To see the PDF you need to pay",
     pagar: "Pay and see the PDF",
-    nota: "Secure payment with Hotmart (cards and local payment methods). Right after paying, Hotmart gives you access to the PDF and emails it to you.",
+    nota: "Hotmart shows the price converted to your local currency. Secure payment with cards and local payment methods. Right after paying, Hotmart gives you access to the PDF and emails it to you.",
     pronto: "Available very soon",
     volver: "← Change language",
     cerrar: "Close",
@@ -34,7 +34,7 @@ const TXT = {
     titulo: "Jotahcron.pdf em português",
     texto: "Para ver o PDF você precisa pagar",
     pagar: "Pagar e ver o PDF",
-    nota: "Pagamento seguro com a Hotmart (cartão, Pix e meios do seu país). Assim que você paga, a Hotmart libera o PDF e envia para o seu e-mail.",
+    nota: "A Hotmart mostra o preço convertido para a moeda do seu país (no Brasil, em reais). Pagamento seguro com cartão, Pix e meios locais. Assim que você paga, a Hotmart libera o PDF e envia para o seu e-mail.",
     pronto: "Disponível em breve",
     volver: "← Trocar idioma",
     cerrar: "Fechar",
