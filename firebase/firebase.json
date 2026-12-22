@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "jotahcron",
+    "site": "jotahcore",
     "public": "public",
     "ignore": ["**/.*"]
   }
