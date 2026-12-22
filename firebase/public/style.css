@@ -55,6 +55,12 @@ body {
   letter-spacing: -0.01em;
 }
 
+.alias {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
 /* Títulos de sección */
 .label {
   margin-top: clamp(36px, 6vh, 52px);
@@ -62,6 +68,8 @@ body {
   font-weight: 500;
   color: var(--muted);
 }
+
+.label.contact { margin-top: clamp(56px, 9vh, 80px); }
 
 /* Proyectos propios */
 .brands {
