@@ -22,4 +22,16 @@ Iconos de marca: [Simple Icons](https://simpleicons.org) (CC0).
 
 ## Venta de Jotahcron.pdf
 
+**Desactivada por ahora:** el botón y la ventana de compra están comentados en `index.html`. Para reactivarlos, descomenta los dos bloques.
+
 El botón "Quiero ver Jotahcron.pdf" abre una ventana: la persona elige idioma (English, Español, Português), ve el precio y paga en Hotmart, que le entrega el PDF. El PDF ya no está en este repo (sería descargable gratis). Para activar la venta pega los links de checkout de Hotmart en `CHECKOUT` dentro de `comprar.js`; el precio está en `PRECIO`. Mientras un link esté vacío, ese idioma muestra "Muy pronto".
+
+## Versión de Firebase (jotahcron.web.app)
+
+En `firebase/public` está la misma página, solo con la foto y las redes, sin la venta del PDF. Para publicarla:
+
+```
+cd firebase
+npx firebase-tools login
+npx firebase-tools deploy --only hosting --project jotahcron
+```
