@@ -2,6 +2,12 @@
   "hosting": {
     "site": "jotahcore",
     "public": "public",
-    "ignore": ["**/.*"]
+    "ignore": ["**/.*"],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      }
+    ]
   }
 }

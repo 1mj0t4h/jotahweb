@@ -28,7 +28,7 @@ El botón "Quiero ver Jotahcron.pdf" abre una ventana: la persona elige idioma (
 
 ## Versión de Firebase (jotahcore.web.app)
 
-En `firebase/public` está la misma página, solo con la foto y las redes, sin la venta del PDF. Para publicarla:
+En `firebase/public` está la página con la foto, los proyectos (jotahcron, jotahcortex, jotahcairos) y las redes, sin la venta del PDF. Para publicarla:
 
 ```
 cd firebase
