@@ -68,34 +68,12 @@ body {
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: clamp(16px, 6vw, 40px);
+  align-items: center;
+  gap: clamp(24px, 9vw, 48px);
   margin-top: 20px;
 }
-.brands a {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  color: var(--text);
-  text-decoration: none;
-  font-size: 0.85rem;
-  border-radius: 12px;
-  transition: transform 0.15s ease;
-}
-.brands a:hover { transform: translateY(-3px); }
-.brands a:focus-visible { outline: 2px solid var(--text); outline-offset: 6px; }
-.logo {
-  width: 72px;
-  height: 72px;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  border-radius: 20px;
-}
-.logo img { display: block; }
-.logo.cortex { background: #0c0c14; box-shadow: inset 0 0 0 1px #2a2a34; }
-.logo.cairos { background: #7cc4ee; }
-.logo.cairos img { image-rendering: pixelated; }
+.brands img { display: block; }
+.brands .pixel { image-rendering: pixelated; }
 
 .socials {
   list-style: none;
@@ -124,5 +102,5 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .socials a, .brands a { transition: none; }
+  .socials a { transition: none; }
 }
