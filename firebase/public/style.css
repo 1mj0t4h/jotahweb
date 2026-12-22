@@ -69,8 +69,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: clamp(24px, 9vw, 48px);
-  margin-top: 20px;
+  gap: clamp(22px, 7vw, 36px);
+  margin-top: 10px;
 }
 .brands img { display: block; }
 .brands .pixel { image-rendering: pixelated; }
@@ -81,7 +81,7 @@ body {
   flex-wrap: nowrap;
   justify-content: center;
   gap: var(--icon-gap);
-  margin-top: 24px;
+  margin-top: 14px;
 }
 
 .socials a {
